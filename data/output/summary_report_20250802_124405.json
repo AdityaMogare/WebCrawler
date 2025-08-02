@@ -1,0 +1,30 @@
+{
+  "total_records": 6,
+  "generated_at": "2025-08-02T12:44:05.730339",
+  "sites": {
+    "IMDb": 2,
+    "Film Festivals": 2,
+    "Variety": 2
+  },
+  "types": {
+    "person": 2,
+    "director": 1,
+    "executive": 1,
+    "article": 1,
+    "festival": 1
+  },
+  "contact_info": {
+    "records_with_emails": 6,
+    "records_with_phones": 6,
+    "total_emails": 8,
+    "total_phones": 7
+  },
+  "top_companies": {
+    "A24": 2,
+    "Syncopy Films": 1,
+    "Legendary Pictures": 1
+  },
+  "top_titles": {
+    "New Film Project Announced": 1
+  }
+}

@@ -1,0 +1,125 @@
+[
+  {
+    "name": "Christopher Nolan",
+    "profession": "Film Director",
+    "company": "Syncopy Films",
+    "emails": [
+      "nolan@example.com",
+      "chris@syncopy.com"
+    ],
+    "phones": [
+      "+1-555-0123",
+      "+44-20-7946-0958"
+    ],
+    "site": "IMDb",
+    "type": "person",
+    "crawled_at": "2025-08-02T12:44:05.233938",
+    "known_for": [
+      "Inception",
+      "The Dark Knight",
+      "Interstellar"
+    ],
+    "cleaned_at": "2025-08-02T12:44:05.234968",
+    "record_id": "christopher_nolan_syncopy_films_imdb"
+  },
+  {
+    "name": "Greta Gerwig",
+    "profession": "Film Director",
+    "company": "A24",
+    "emails": [
+      "greta@a24.com",
+      "gerwig@example.com"
+    ],
+    "phones": [
+      "+1-555-0456"
+    ],
+    "site": "IMDb",
+    "type": "person",
+    "crawled_at": "2025-08-02T12:44:05.234095",
+    "known_for": [
+      "Lady Bird",
+      "Little Women",
+      "Barbie"
+    ],
+    "cleaned_at": "2025-08-02T12:44:05.235037",
+    "record_id": "greta_gerwig_a24_imdb"
+  },
+  {
+    "name": "Denis Villeneuve",
+    "profession": "Film Director",
+    "company": "Legendary Pictures",
+    "emails": [
+      "denis@legendary.com"
+    ],
+    "phones": [
+      "+1-555-0789"
+    ],
+    "site": "Film Festivals",
+    "type": "director",
+    "crawled_at": "2025-08-02T12:44:05.234097",
+    "films": [
+      "Dune",
+      "Arrival",
+      "Blade Runner 2049"
+    ],
+    "cleaned_at": "2025-08-02T12:44:05.236924",
+    "record_id": "denis_villeneuve_legendary_pictures_film_festivals"
+  },
+  {
+    "name": "Ari Aster",
+    "profession": "Film Director",
+    "company": "A24",
+    "emails": [
+      "ari@a24.com"
+    ],
+    "phones": [
+      "+1-555-0321"
+    ],
+    "site": "Variety",
+    "type": "executive",
+    "crawled_at": "2025-08-02T12:44:05.234099",
+    "description": "Director known for horror films like Hereditary and Midsommar",
+    "cleaned_at": "2025-08-02T12:44:05.236957",
+    "record_id": "ari_aster_a24_variety"
+  },
+  {
+    "title": "New Film Project Announced",
+    "author": "John Smith",
+    "date": "2024-01-15",
+    "content": "A new film project has been announced by Warner Bros. Studios. Contact us at info@warnerbros.com or call 1-555-9999 for more information.",
+    "emails": [
+      "info@warnerbros.com"
+    ],
+    "phones": [
+      "+1-555-9999"
+    ],
+    "companies": [
+      "Warner Bros. Studios"
+    ],
+    "people": [
+      "John Smith"
+    ],
+    "site": "Variety",
+    "type": "article",
+    "crawled_at": "2025-08-02T12:44:05.234101",
+    "cleaned_at": "2025-08-02T12:44:05.236991",
+    "record_id": "__variety"
+  },
+  {
+    "festival_name": "Sundance Film Festival",
+    "location": "Park City, Utah",
+    "dates": "January 18-28, 2024",
+    "description": "Contact festival organizers at info@sundance.org or 1-555-8888",
+    "emails": [
+      "info@sundance.org"
+    ],
+    "phones": [
+      "+1-555-8888"
+    ],
+    "site": "Film Festivals",
+    "type": "festival",
+    "crawled_at": "2025-08-02T12:44:05.234105",
+    "cleaned_at": "2025-08-02T12:44:05.237006",
+    "record_id": "__film_festivals"
+  }
+]

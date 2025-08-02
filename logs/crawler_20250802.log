@@ -1,0 +1,66 @@
+2025-08-02 12:44:05 - parser.data_cleaner - INFO - Starting data cleaning for 7 records
+2025-08-02 12:44:05 - parser.data_cleaner - INFO - Data cleaning completed: 6 unique records
+2025-08-02 12:44:05 - parser.output_manager - INFO - Data saved to JSON: data/output/crawled_data_20250802_124405.json (6 records)
+2025-08-02 12:44:05 - parser.output_manager - INFO - Data saved to CSV: data/output/crawled_data_20250802_124405.csv (6 records)
+2025-08-02 12:44:05 - parser.output_manager - INFO - Data saved to database: data/output/crawler_data.db (6 records)
+2025-08-02 12:44:05 - parser.output_manager - ERROR - Error exporting to Excel: module 'numpy' has no attribute 'float'.
+`np.float` was a deprecated alias for the builtin `float`. To avoid this error in existing code, use `float` by itself. Doing this will not modify any behavior and is safe. If you specifically wanted the numpy scalar type, use `np.float64` here.
+The aliases was originally deprecated in NumPy 1.20; for more details and guidance see the original release note at:
+    https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+2025-08-02 12:44:05 - parser.output_manager - INFO - Summary report saved: data/output/summary_report_20250802_124405.json
+2025-08-02 12:45:50 - crawler.manager - INFO - Loaded 4 spiders
+2025-08-02 12:45:50 - crawler.manager - INFO - Starting crawl for IMDb
+2025-08-02 12:45:50 - crawler.base_spider - INFO - Starting crawl for IMDb
+2025-08-02 12:46:23 - crawler.base_spider - INFO - Crawl completed for IMDb: 0 results
+2025-08-02 12:46:23 - crawler.manager - INFO - Crawl completed for IMDb: 0 results
+2025-08-02 12:46:23 - parser.data_cleaner - INFO - Starting data cleaning for 0 records
+2025-08-02 12:46:23 - parser.data_cleaner - INFO - Data cleaning completed: 0 unique records
+2025-08-02 12:46:23 - parser.output_manager - INFO - Data saved to JSON: data/output/crawled_data_20250802_124623.json (0 records)
+2025-08-02 12:46:23 - parser.output_manager - INFO - Summary report saved: data/output/summary_report_20250802_124623.json
+2025-08-02 12:46:33 - crawler.manager - INFO - Loaded 4 spiders
+2025-08-02 12:46:33 - crawler.manager - INFO - Loaded 4 spiders
+2025-08-02 12:47:22 - crawler.manager - INFO - Loaded 4 spiders
+2025-08-02 12:47:22 - crawler.manager - INFO - Loaded 4 spiders
+2025-08-02 12:47:22 - __main__ - INFO - Starting Web Crawler Demo
+2025-08-02 12:47:22 - __main__ - INFO - Step 1: Crawling data from sites...
+2025-08-02 12:47:22 - crawler.manager - INFO - Starting crawl for IMDb
+2025-08-02 12:47:22 - crawler.base_spider - INFO - Starting crawl for IMDb
+2025-08-02 12:47:56 - crawler.base_spider - INFO - Crawl completed for IMDb: 0 results
+2025-08-02 12:47:56 - crawler.manager - INFO - Crawl completed for IMDb: 0 results
+2025-08-02 12:47:56 - crawler.manager - INFO - Starting crawl for Variety
+2025-08-02 12:47:56 - crawler.base_spider - INFO - Starting crawl for Variety
+2025-08-02 12:49:05 - crawler.browser_manager - INFO - Created chrome driver
+2025-08-02 12:51:58 - crawler.browser_manager - ERROR - Error loading https://variety.com/t/tv/: HTTPConnectionPool(host='localhost', port=49860): Read timed out. (read timeout=120)
+2025-08-02 12:54:03 - crawler.browser_manager - ERROR - Error loading https://variety.com/t/executives/: HTTPConnectionPool(host='localhost', port=49860): Read timed out. (read timeout=120)
+2025-08-02 12:56:08 - crawler.browser_manager - ERROR - Error loading https://variety.com/t/executives/executive-moves/: HTTPConnectionPool(host='localhost', port=49860): Read timed out. (read timeout=120)
+2025-08-02 12:56:08 - crawler.base_spider - INFO - Crawl completed for Variety: 10 results
+2025-08-02 12:56:08 - crawler.manager - INFO - Crawl completed for Variety: 10 results
+2025-08-02 12:56:08 - crawler.manager - INFO - Starting crawl for Film Festivals
+2025-08-02 12:56:08 - crawler.base_spider - INFO - Starting crawl for Film Festivals
+2025-08-02 12:56:13 - crawler.base_spider - ERROR - Error making request to https://www.filmfestivals.com/directors: 404 Client Error: Not Found for url: https://www.filmfestivals.com/directors
+2025-08-02 12:56:35 - crawler.base_spider - ERROR - Error making request to https://www.filmfestivals.com/blog/fest21/register_a_film: 403 Client Error: Forbidden for url: https://www.filmfestivals.com/blog/fest21/register_a_film
+2025-08-02 12:56:39 - crawler.base_spider - ERROR - Error making request to https://www.filmfestivals.com/news: 404 Client Error: Not Found for url: https://www.filmfestivals.com/news
+2025-08-02 12:56:45 - crawler.base_spider - ERROR - Error making request to https://www.sundance.org/artists/: 404 Client Error: Not Found for url: https://www.sundance.org/artists/
+2025-08-02 12:56:50 - crawler.base_spider - ERROR - Error making request to https://www.cannes.com/en/artists/: 404 Client Error: Not Found for url: https://www.cannes.com/en/artists/
+2025-08-02 12:56:50 - crawler.base_spider - INFO - Crawl completed for Film Festivals: 0 results
+2025-08-02 12:56:50 - crawler.manager - INFO - Crawl completed for Film Festivals: 0 results
+2025-08-02 12:56:50 - __main__ - INFO - Step 2: Extracting and combining results...
+2025-08-02 12:56:50 - __main__ - INFO - Extracted 0 results from imdb
+2025-08-02 12:56:50 - __main__ - INFO - Extracted 10 results from variety
+2025-08-02 12:56:50 - __main__ - INFO - Extracted 0 results from film_festivals
+2025-08-02 12:56:50 - __main__ - INFO - Step 3: Cleaning and deduplicating data...
+2025-08-02 12:56:50 - parser.data_cleaner - INFO - Starting data cleaning for 10 records
+2025-08-02 12:56:50 - parser.data_cleaner - INFO - Data cleaning completed: 10 unique records
+2025-08-02 12:56:50 - __main__ - INFO - Step 4: Saving results...
+2025-08-02 12:56:50 - parser.output_manager - INFO - Data saved to JSON: data/output/crawled_data_20250802_125650.json (10 records)
+2025-08-02 12:56:50 - parser.output_manager - ERROR - Error exporting to Excel: module 'numpy' has no attribute 'float'.
+`np.float` was a deprecated alias for the builtin `float`. To avoid this error in existing code, use `float` by itself. Doing this will not modify any behavior and is safe. If you specifically wanted the numpy scalar type, use `np.float64` here.
+The aliases was originally deprecated in NumPy 1.20; for more details and guidance see the original release note at:
+    https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+2025-08-02 12:56:50 - __main__ - WARNING - Could not export to Excel: module 'numpy' has no attribute 'float'.
+`np.float` was a deprecated alias for the builtin `float`. To avoid this error in existing code, use `float` by itself. Doing this will not modify any behavior and is safe. If you specifically wanted the numpy scalar type, use `np.float64` here.
+The aliases was originally deprecated in NumPy 1.20; for more details and guidance see the original release note at:
+    https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+2025-08-02 12:56:50 - __main__ - INFO - Step 5: Generating summary report...
+2025-08-02 12:56:50 - parser.output_manager - INFO - Summary report saved: data/output/summary_report_20250802_125650.json
+2025-08-02 12:56:50 - __main__ - INFO - Web Crawler Demo completed successfully!

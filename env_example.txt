@@ -1,0 +1,30 @@
+# Web Crawler Demo Configuration
+
+# Database Configuration
+DATABASE_URL=sqlite:///crawler_data.db
+
+# Redis Configuration (for job queue)
+REDIS_URL=redis://localhost:6379/0
+
+# Logging Configuration
+LOG_LEVEL=INFO
+
+# Crawler Settings
+REQUEST_DELAY=2.0
+CONCURRENT_REQUESTS=1
+DOWNLOAD_DELAY=1.0
+
+# Scheduler Settings
+DEFAULT_SCHEDULE=0 2 * * *
+MAX_JOBS=10
+JOB_TIMEOUT=3600
+
+# Parser Settings
+FUZZY_MATCH_THRESHOLD=80
+DEDUPLICATION_ENABLED=true
+OUTPUT_FORMAT=json
+OUTPUT_DIR=data/output
+
+# Notification Settings
+ENABLE_NOTIFICATIONS=false
+NOTIFICATION_EMAIL= 
